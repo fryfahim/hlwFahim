@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-accent="purple">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MD. Fahim Hossain Khan — AI/ML &amp; Software Engineer</title>
+  <meta name="description" content="Portfolio of MD. Fahim Hossain Khan — Final-semester CSE student at North South University specializing in AI/ML, Vision-Language Models, Android, and FastAPI backend systems." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <!-- Ambient animated background orbs -->
+  <div class="bg-effects" aria-hidden="true">
+    <div class="bg-orb orb-purple"></div>
+    <div class="bg-orb orb-orange"></div>
+    <div class="bg-orb orb-green"></div>
+    <div class="bg-orb orb-white"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#gallery">Demos</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="color-picker" role="group" aria-label="Accent color theme">
+          <button class="swatch swatch-purple active" data-accent="purple" type="button" title="Purple shade" aria-label="Purple theme"></button>
+          <button class="swatch swatch-orange" data-accent="orange" type="button" title="Orange shade" aria-label="Orange theme"></button>
+          <button class="swatch swatch-green" data-accent="green" type="button" title="Green shade" aria-label="Green theme"></button>
+          <button class="swatch swatch-white" data-accent="white" type="button" title="White light mode" aria-label="White theme"></button>
+        </div>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark or light mode" title="Toggle dark/light mode">
+          <span id="theme-icon">☀️</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-grid">
+        <div class="hero-content reveal">
+          <div class="badge">Final-Semester CSE @ North South University · Graduating Dec 2026</div>
+          <h1>MD. Fahim <span class="gradient-text">Hossain Khan</span></h1>
+          <p class="typed-line">I build <span id="typed" class="typed-text"></span><span class="caret" aria-hidden="true"></span></p>
+          <p class="hero-sub">
+            Building end-to-end <strong>AI/ML systems</strong>, <strong>Vision-Language Models</strong>, and <strong>Full-Stack Mobile &amp; Backend</strong> applications—from dataset curation and LoRA fine-tuning to Android and FastAPI deployment.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="assets/MD_Fahim_Hossain_Khan_CV_AIML.pdf" target="_blank" rel="noopener">Download AI/ML CV (PDF)</a>
+            <a class="btn btn-secondary" href="assets/MD_Fahim_Hossain_Khan_CV_SWE.pdf" target="_blank" rel="noopener">Download SWE CV (PDF)</a>
+            <a class="btn btn-ghost" href="https://github.com/fryfahim" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/md-fahim-khan-95b16a255" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="hero-photo-wrap reveal">
+          <div class="photo-stage" data-tilt>
+            <div class="photo-ring">
+              <img src="assets/photo-portrait.jpg" alt="Portrait of MD. Fahim Hossain Khan" class="hero-photo" width="900" height="1125" />
+            </div>
+            <span class="chip chip-purple">AI / ML</span>
+            <span class="chip chip-orange">Android</span>
+            <span class="chip chip-green">FastAPI</span>
+            <span class="chip chip-white">VLMs</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-grid reveal">
+        <div class="stat-card">
+          <div class="stat-num"><span data-count="50.41" data-decimals="2">50.41</span> <span class="stat-unit">chrF</span></div>
+          <div class="stat-label">Gemma 4 E4B LoRA (88.7/100 doctor score)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num"><span data-count="93.34" data-decimals="2" data-suffix="%">93.34%</span></div>
+          <div class="stat-label">LifeWell XAI test accuracy (0.93 F1)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num"><span data-count="15">15</span> <span class="stat-unit">Tests</span></div>
+          <div class="stat-label">Automated Pytest suite in CourseHub</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num"><span data-count="1149" data-suffix="+" data-comma="1">1,149+</span></div>
+          <div class="stat-label">New followers in 3 wks (EDM client launch)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Demos -->
+    <section id="gallery" class="section container">
+      <div class="section-head reveal">
+        <div>
+          <h2>Project Demos</h2>
+          <p class="section-desc">Live UI previews from LifeWell XAI, CourseHub, and BanglaRAD. Tap any screenshot to view it larger.</p>
+        </div>
+      </div>
+
+      <h3 class="demo-subheading reveal">LifeWell XAI — Streamlit ML &amp; Explainability Demo</h3>
+      <div class="demo-lifewell-grid">
+        <figure class="gallery-item demo-web reveal" data-lightbox>
+          <img src="assets/demo-lifewell-input.png" alt="LifeWell XAI personal profile indicator sliders" width="1024" height="504" loading="lazy" />
+          <figcaption>1. Survey Input Indicators</figcaption>
+        </figure>
+        <figure class="gallery-item demo-web reveal" data-lightbox>
+          <img src="assets/demo-lifewell-result.png" alt="LifeWell XAI prediction confidence and feature importance" width="1024" height="503" loading="lazy" />
+          <figcaption>2. Prediction &amp; Feature Importance</figcaption>
+        </figure>
+        <figure class="gallery-item demo-web reveal" data-lightbox>
+          <img src="assets/demo-lifewell-summary.png" alt="LifeWell XAI profile summary" width="1024" height="505" loading="lazy" />
+          <figcaption>3. Profile Summary</figcaption>
+        </figure>
+      </div>
+
+      <h3 class="demo-subheading reveal">CourseHub — Student &amp; Admin Dashboards</h3>
+      <div class="demo-coursehub-wrap">
+        <figure class="gallery-item demo-coursehub reveal" data-lightbox>
+          <img src="assets/demo-coursehub.png" alt="CourseHub Student and Admin Dashboard UI from GitHub Wiki" loading="lazy" />
+          <figcaption>CourseHub · Student &amp; Admin Dashboards</figcaption>
+        </figure>
+      </div>
+
+      <h3 class="demo-subheading reveal">BanglaRAD Android App Demo — End-to-End Patient Flow</h3>
+      <div class="demo-mobile-grid">
+        <figure class="gallery-item demo-phone reveal" data-lightbox>
+          <img src="assets/banglarad-home.jpg" alt="BanglaRAD Home screen with Camera, Gallery, and Modality guide" loading="lazy" />
+          <figcaption>1. Home &amp; Modalities</figcaption>
+        </figure>
+        <figure class="gallery-item demo-phone reveal" data-lightbox>
+          <img src="assets/banglarad-input.jpg" alt="BanglaRAD Image crop and optional report text input" loading="lazy" />
+          <figcaption>2. Image &amp; Report Input</figcaption>
+        </figure>
+        <figure class="gallery-item demo-phone reveal" data-lightbox>
+          <img src="assets/banglarad-safety.jpg" alt="BanglaRAD Safety check rejecting non-radiology image" loading="lazy" />
+          <figcaption>3. Non-Radiology Safety Gate</figcaption>
+        </figure>
+        <figure class="gallery-item demo-phone reveal" data-lightbox>
+          <img src="assets/banglarad-result.jpg" alt="BanglaRAD Simple Bangla explanation with read-aloud audio button" loading="lazy" />
+          <figcaption>4. Bangla Explanation &amp; Audio</figcaption>
+        </figure>
+        <figure class="gallery-item demo-phone reveal" data-lightbox>
+          <img src="assets/banglarad-history.jpg" alt="BanglaRAD On-device history screen" loading="lazy" />
+          <figcaption>5. On-Device History</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Research & Projects -->
+    <section id="projects" class="section container">
+      <div class="section-head reveal">
+        <div>
+          <h2>Research &amp; Projects</h2>
+          <p class="section-desc">Selected research prototypes, ML web apps, and full-stack software systems.</p>
+        </div>
+        <div class="filter-group" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all" type="button">All</button>
+          <button class="filter-btn" data-filter="aiml" type="button">AI / ML</button>
+          <button class="filter-btn" data-filter="swe" type="button">Full-Stack &amp; Mobile</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="card project-card reveal" data-category="aiml swe">
+          <div class="card-top">
+            <span class="tag tag-accent">Ongoing Research · 2026</span>
+            <span class="card-meta">Android + VLM</span>
+          </div>
+          <h3>BanglaRAD — Bangla Radiology Image Captioning</h3>
+          <p class="card-body">
+            End-to-end research prototype generating patient-friendly Bangla explanations of radiology images. Built a 2,655-row dataset from ROCOv2 (9,927 pairs) via Gemini API (mean 88.7/100 across 200 doctor-reviewed samples) and benchmarked 4 LoRA-tuned VLMs on 500 test images, with Gemma 4 E4B achieving 50.41 chrF and 17.41 BLEU (+18–23 chrF over zero-shot).
+          </p>
+          <p class="card-body">
+            Deployed via a Kotlin &amp; Jetpack Compose Android app (radiology gating, read-aloud, local history) connected to a FastAPI server on Kaggle dual T4 GPUs through Cloudflare Quick Tunnel &amp; Workers.
+          </p>
+          <div class="pill-row">
+            <span class="pill">Python</span>
+            <span class="pill">Gemma 4 E4B</span>
+            <span class="pill">LoRA</span>
+            <span class="pill">Kotlin</span>
+            <span class="pill">Jetpack Compose</span>
+            <span class="pill">FastAPI</span>
+            <span class="pill">Cloudflare</span>
+          </div>
+        </article>
+
+        <article class="card project-card reveal" data-category="aiml">
+          <div class="card-top">
+            <span class="tag">2025</span>
+            <a class="card-link" href="https://github.com/fryfahim/LifeWell_XAI" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <h3>LifeWell XAI — Life Satisfaction Prediction System</h3>
+          <p class="card-body">
+            Explainable ML web app predicting life satisfaction from 7 survey predictors selected out of 384 columns across 18,957 SHILD2012 census records (iterative imputation, ordinal encoding, SMOTE, RFECV). Benchmarked 8+ models including XGBoost, LightGBM, and BART.
+          </p>
+          <p class="card-body">
+            Deployed the top Gradient Boosting model (93.34% test accuracy, 0.9300 F1-score) in a Streamlit interface with real-time inference and built-in feature-importance charts.
+          </p>
+          <div class="pill-row">
+            <span class="pill">Python</span>
+            <span class="pill">scikit-learn</span>
+            <span class="pill">XGBoost</span>
+            <span class="pill">LightGBM</span>
+            <span class="pill">Streamlit</span>
+            <span class="pill">Pandas</span>
+          </div>
+        </article>
+
+        <article class="card project-card reveal" data-category="swe">
+          <div class="card-top">
+            <span class="tag">2025</span>
+            <a class="card-link" href="https://github.com/fryfahim/CourseHub" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <h3>CourseHub — Student Course Management System</h3>
+          <p class="card-body">
+            Full-stack course management platform featuring role-based student/admin registration and login APIs (Pydantic validation), separate dashboards, and REST endpoints for course CRUD, enrollment, and grading.
+          </p>
+          <p class="card-body">
+            Designed a normalized 5-table MySQL schema (users, students, admins, courses, enrollments) with foreign-key constraints and verified all modules with a 15-case Pytest suite across 5 test modules.
+          </p>
+          <div class="pill-row">
+            <span class="pill">Python</span>
+            <span class="pill">FastAPI</span>
+            <span class="pill">SQLAlchemy</span>
+            <span class="pill">MySQL</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">Pytest</span>
+          </div>
+        </article>
+
+        <article class="card project-card reveal" data-category="swe">
+          <div class="card-top">
+            <span class="tag">2023</span>
+            <a class="card-link" href="https://github.com/fryfahim/inventory-management-vinyl-cd-shop" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <h3>Inventory Management &amp; Billing System</h3>
+          <p class="card-body">
+            Multi-window Java Swing desktop application for a vinyl &amp; CD shop supporting user authentication, multi-category inventory (Music, Movies, Games), item search/sorting, and invoice generation using OOP interfaces, inheritance, and a custom Iterable collection.
+          </p>
+          <div class="pill-row">
+            <span class="pill">Java</span>
+            <span class="pill">Java Swing</span>
+            <span class="pill">OOP</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills" class="section container">
+      <h2 class="reveal">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="card reveal">
+          <h3>AI, ML &amp; LLMs</h3>
+          <p>scikit-learn, XGBoost, LightGBM, Hugging Face Transformers, Unsloth, LoRA Fine-Tuning, Gemini API, Gemma 4 E4B, Vision-Language Models, Pandas, NumPy, Matplotlib, Imbalanced-learn (SMOTE)</p>
+        </div>
+        <div class="card reveal">
+          <h3>Programming Languages</h3>
+          <p>Python, Java, Kotlin, SQL, JavaScript, HTML, CSS</p>
+        </div>
+        <div class="card reveal">
+          <h3>Backend, Mobile &amp; Cloud</h3>
+          <p>FastAPI, Uvicorn, SQLAlchemy, Pydantic, REST APIs, Streamlit, Android (Kotlin, Jetpack Compose), Cloudflare Workers &amp; Tunnels</p>
+        </div>
+        <div class="card reveal">
+          <h3>Databases, Automation &amp; Tools</h3>
+          <p>MySQL, Relational Schema Design, openpyxl, Pytest, Git, GitHub, Jupyter Notebook, Google Colab, Kaggle, Eclipse</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Leadership -->
+    <section id="experience" class="section container">
+      <h2 class="reveal">Experience &amp; Leadership</h2>
+      <div class="exp-list">
+        <div class="card reveal">
+          <div class="card-top">
+            <div>
+              <h3>Freelance Data &amp; Excel Automation</h3>
+              <span class="card-meta">Dhaka, Bangladesh</span>
+            </div>
+            <span class="tag">2026</span>
+          </div>
+          <ul class="clean-list">
+            <li>Built a reusable monthly billing template in Excel using Python (<code>openpyxl</code>), automating chargeable-weight rounding, surcharges, fuel charges, and BDT/USD currency conversion.</li>
+            <li>Digitized a courier rate card into structured tabular format and formatted shipping invoices for a garment exporter.</li>
+          </ul>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-top">
+            <div class="exp-brand">
+              <img src="assets/edm-logo.png" alt="Elevate Digital Marketing logo" class="exp-logo" loading="lazy" />
+              <div>
+                <h3>Co-Founder — Elevate Digital Marketing (EDM)</h3>
+                <span class="card-meta">Dhaka, Bangladesh · Leadership &amp; Entrepreneurship</span>
+              </div>
+            </div>
+            <span class="tag">2026 – Present</span>
+          </div>
+          <ul class="clean-list">
+            <li>Co-founded a digital marketing agency helping local businesses (restaurants, clinics, real estate, retail) build an online presence across Facebook, Instagram, and Meta Ads.</li>
+            <li>Delivered the first client campaign (HEIDO clothing, winter launch): produced 5 static creatives, 3 Reels, ad copywriting, and Meta ad boosting, gaining <strong>1,149 new followers</strong>, <strong>21,791 impressions</strong>, <strong>18,715 views</strong>, and a <strong>3.0% engagement rate</strong> within 3 weeks on a BDT 3,110 ad budget.</li>
+            <li>Designed Starter and Growth campaign packages and managed client onboarding and service agreements.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section container">
+      <h2 class="reveal">Education</h2>
+      <div class="card reveal">
+        <div class="card-top">
+          <div>
+            <h3>North South University (NSU)</h3>
+            <p class="edu-degree">Bachelor of Science in Computer Science and Engineering · Dhaka, Bangladesh</p>
+          </div>
+          <span class="tag">Expected Dec 2026</span>
+        </div>
+        <p class="card-body"><strong>CGPA:</strong> 3.17 / 4.00</p>
+        <p class="card-body"><strong>Relevant Coursework:</strong> Database Systems, Data Structures and Algorithms, Artificial Intelligence, Machine Learning, Software Engineering</p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <div class="card contact-card reveal">
+        <h2>Get In Touch</h2>
+        <p class="section-desc">Open to Software Engineering, AI/ML Engineering, and Data Analytics roles or internships.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:fk017431@gmail.com">fk017431@gmail.com</a>
+          <a class="btn btn-secondary" href="tel:+8801975217016">+880 1975-217016</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/md-fahim-khan-95b16a255" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href="https://github.com/fryfahim" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© 2026 MD. Fahim Hossain Khan · Hosted on GitHub Pages</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button class="lightbox-close" type="button" aria-label="Close photo">×</button>
+    <img id="lightbox-img" alt="" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
